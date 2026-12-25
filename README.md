@@ -27,10 +27,6 @@ Key findings:
 - **Texture features (LBP, GLCM)** carry most of the information; HOG adds nothing on top of them.
 - **Glioma** is the hardest class for both approaches (recall 0.615 for the SVM, 0.839 for the CNN), mostly confused with meningioma.
 
-| Confusion matrices (SVM left, CNN right) | Grad-CAM (top: correct, bottom: errors) |
-| --- | --- |
-| ![Confusion matrices](figures/confusion_matrices.png) | ![Grad-CAM](figures/gradcam.png) |
-
 ## Repository structure
 
 ```
@@ -69,10 +65,6 @@ If loading `models/classical.joblib` fails with a version error, install the sci
 ## Dataset
 
 [Brain Tumor MRI Dataset](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset) by Masoud Nickparvar (Kaggle), combining the Figshare, SARTAJ and Br35H datasets. The dataset is not included in this repository; the notebook downloads it.
-
-## Report
-
-The full write-up (methods, ablations, error analysis, references) is in [`docs/`](docs/).
 
 ## Disclaimer
 
