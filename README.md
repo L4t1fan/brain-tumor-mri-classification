@@ -1,6 +1,6 @@
 # Brain Tumor MRI Classification: Classical Image Processing vs. a Fine-Tuned CNN
 
-Final project for **CII4F3 Digital Image Processing (Pengolahan Citra Digital)**, by Gevin Latifan.
+Final project for 'Pengolahan Citra Digital', by Gevin Latifan.
 
 The project classifies 2-D brain MRI slices into four classes (**glioma, meningioma, pituitary tumor, no tumor**) along two tracks that share one pre-processing stage:
 
@@ -8,8 +8,6 @@ The project classifies 2-D brain MRI slices into four classes (**glioma, meningi
 - **Deep learning track (state of the art):** an ImageNet-pretrained **EfficientNet-B0** fine-tuned end to end, with **Grad-CAM** explanations.
 
 Both are wrapped in a **Streamlit web app** that shows every processing stage and both predictions.
-
-![App screenshot](figures/app_screenshot.png)
 
 ## Results
 
