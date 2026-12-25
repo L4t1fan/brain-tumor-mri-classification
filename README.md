@@ -38,9 +38,6 @@ Key findings:
 │   ├── classical.joblib             #   best classical pipeline (SVM)
 │   ├── cnn.pt                       #   fine-tuned EfficientNet-B0 weights
 │   └── cnn_config.json              #   pre-processing used by the CNN
-├── results/                         # CSV tables behind the report
-├── figures/                         # figures used in the report and slides
-└── docs/                            # final report (PDF)
 ```
 
 ## Running the experiments
